@@ -1,3 +1,9 @@
 WORK_DATA=/usr/local/uptime-kuma/data
 WORK_PORT=3001
 WORK_HOST=localhost
+export UPTIME_KUMA_DB_TYPE=mariadb
+export UPTIME_KUMA_DB_HOSTNAME=127.0.0.1
+export UPTIME_KUMA_DB_PORT=3306
+export UPTIME_KUMA_DB_NAME=uptime
+export UPTIME_KUMA_DB_USERNAME=uptime
+export UPTIME_KUMA_DB_PASSWORD="uptime"
