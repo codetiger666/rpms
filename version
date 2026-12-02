@@ -12,6 +12,9 @@ vaultwarden---1.37.5---dani-garcia/vaultwarden---release
 hysteria---2.14.0---apernet/hysteria---release---sed 's/v//' | sed 's/app\///'
 xray---26.11.9---XTLS/Xray-core---release---sed 's/v//'
 nodejs20---20.20.2---nodejs/node---release---echo $(curl https://api.github.com/repos/nodejs/node/releases?page=1&per_page=1000 | jq -r '.[].tag_name' | grep '^v20' | head -n1 | sed 's/v//')---new
+nodejs22---22.20.5---nodejs/node---release---echo $(curl https://api.github.com/repos/nodejs/node/releases?page=1&per_page=1000 | jq -r '.[].tag_name' | grep '^v22' | head -n1 | sed 's/v//')---new
+nodejs24---24.22.0---nodejs/node---release---echo $(curl https://api.github.com/repos/nodejs/node/releases?page=1&per_page=1000 | jq -r '.[].tag_name' | grep '^v24' | head -n1 | sed 's/v//')---new
+nodejs26---26.13.0---nodejs/node---release---echo $(curl https://api.github.com/repos/nodejs/node/releases?page=1&per_page=1000 | jq -r '.[].tag_name' | grep '^v26' | head -n1 | sed 's/v//')---new
 uptime-kuma---2.5.13---louislam/uptime-kuma---release
 electerm---5.20.0---electerm/electerm---release---sed 's/v//'
 new-api---1.0.0-rc.52---QuantumNous/new-api---release---sed 's/v//'

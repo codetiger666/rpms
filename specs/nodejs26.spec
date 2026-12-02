@@ -1,0 +1,36 @@
+Name:           nodejs26
+Version:        codetiger_version
+Release:        1%{?dist}
+Summary:        nodejs26编译
+# 指定版本号覆盖版本
+Epoch:          2
+
+License:        GPL
+URL:            https://gybyt.cn
+Source0:        https://github.com/nodejs/nodejs/releases/download/%{name}-%{version}.tar.gz
+# 禁用依赖推断
+AutoReqProv:    no
+
+# 禁用 strip 空静态库
+%global __brp_strip_static_archive %{nil}
+
+%description
+nodejs26编译
+
+# 编译前准备
+%prep
+%setup -q
+
+# 安装
+%install
+%{__mkdir} -p %{buildroot}/usr/local/nodejs/26
+cp -ra bin %{buildroot}/usr/local/nodejs/26
+cp -ra lib %{buildroot}/usr/local/nodejs/26
+cp -ra include %{buildroot}/usr/local/nodejs/26
+
+# 文件列表
+%files
+%{_usr}/local/nodejs/26
+%doc
+
+%changelog

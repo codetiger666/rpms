@@ -23,6 +23,9 @@ on:
             - openssl
             - xray
             - nodejs20
+            - nodejs22
+            - nodejs24
+            - nodejs26
             - uptime-kuma
             - electerm
             - new-api
