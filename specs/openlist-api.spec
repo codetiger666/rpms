@@ -10,7 +10,7 @@ Source1:        openlist-api.service
 Source2:        openlist-api.sh
 Source3:        .env
 
-Requires:       nodejs
+Requires:       nodejs20
 
 %description
 
@@ -20,9 +20,9 @@ Requires:       nodejs
 
 # 安装
 %install
-npm install
-npm install webpack webpack-cli
-npx webpack --mode production
+/usr/local/nodejs/20/bin/npm install
+/usr/local/nodejs/20/bin/npm install webpack webpack-cli
+/usr/local/nodejs/20/bin/npx webpack --mode production
 %{__mkdir} -p %{buildroot}/usr/local/openlist-api
 cp dist/bundle.js %{buildroot}/usr/local/openlist-api/openlist-api.js
 cp -ra public %{buildroot}/usr/local/openlist-api

@@ -22,7 +22,7 @@ on:
             - hysteria
             - openssl
             - xray
-            - nodejs
+            - nodejs20
             - uptime-kuma
             - electerm
             - new-api

@@ -12,7 +12,7 @@ Source1:        config
 Source2:        uptime-kuma.sh
 Source3:        uptime-kuma.service
 
-Requires:       nodejs >= 2:20.18.3
+Requires:       nodejs20 >= 2:20
 
 # 禁用依赖推断
 AutoReqProv:    no
@@ -33,9 +33,9 @@ fi
 
 # 安装
 %install
-npm install
-npm ci --production
-npm run download-dist
+/usr/local/nodejs/20/bin/npm install
+/usr/local/nodejs/20/bin/npm ci --production
+/usr/local/nodejs/20/bin/npm run download-dist
 %{__mkdir} -p %{buildroot}/usr/local/uptime-kuma/app
 cp -ra * %{buildroot}/usr/local/uptime-kuma/app
 %{__install} -p -D -m 0644 %{SOURCE1} %{buildroot}%{_usr}/local/uptime-kuma/config

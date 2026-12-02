@@ -12,7 +12,9 @@ Source1:        config
 Source2:        electerm.sh
 Source3:        electerm.service
 
-Requires:       nodejs >= 2:20.18.3
+Requires:       nodejs20 >= 2:20
+BuildRequires:  nodejs20 >= 2:20
+
 
 # 禁用依赖推断
 AutoReqProv:    no
@@ -33,9 +35,9 @@ fi
 
 # 安装
 %install
-npm config set legacy-peer-deps true
-npm install
-npm run build
+/usr/local/nodejs/20/bin/npm config set legacy-peer-deps true
+/usr/local/nodejs/20/bin/npm install
+/usr/local/nodejs/20/bin/npm run build
 %{__mkdir} -p %{buildroot}/usr/local/electerm/app
 cp -ra * %{buildroot}/usr/local/electerm/app
 %{__install} -p -D -m 0644 %{SOURCE1} %{buildroot}%{_usr}/local/electerm/config

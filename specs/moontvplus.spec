@@ -12,8 +12,8 @@ Source1:        config
 Source2:        moontvplus.sh
 Source3:        moontvplus.service
 
-Requires:       nodejs >= 2:20.18.3
-BuildRequires:  nodejs >= 2:20.18.3
+Requires:       nodejs20 >= 2:20
+BuildRequires:  nodejs20 >= 2:20
 BuildRequires:  gcc-c++
 BuildRequires:  python3
 BuildRequires:  make
@@ -30,12 +30,12 @@ moontvplus编译
 %setup -q
 
 %build
-corepack enable || true
-corepack prepare pnpm@latest --activate || true
-pnpm install --frozen-lockfile
-pnpm run build
+/usr/local/nodejs/20/bin/corepack enable || true
+/usr/local/nodejs/20/bin/corepack prepare pnpm@latest --activate || true
+/usr/local/nodejs/20/bin/pnpm install --frozen-lockfile
+/usr/local/nodejs/20/bin/pnpm run build
 rm -rf node_modules
-pnpm install --prod
+/usr/local/nodejs/20/bin/pnpm install --prod
 
 # 安装后操作
 %post

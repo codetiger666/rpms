@@ -1,7 +1,7 @@
-Name:           nodejs
+Name:           nodejs20
 Version:        codetiger_version
 Release:        1%{?dist}
-Summary:        nodejs编译
+Summary:        nodejs20编译
 # 指定版本号覆盖版本
 Epoch:          2
 
@@ -15,7 +15,7 @@ AutoReqProv:    no
 %global __brp_strip_static_archive %{nil}
 
 %description
-nodejs编译
+nodejs20编译
 
 # 编译前准备
 %prep
@@ -23,19 +23,14 @@ nodejs编译
 
 # 安装
 %install
-%{__mkdir} -p %{buildroot}/usr
-cp -ra bin %{buildroot}/usr
-cp -ra lib %{buildroot}/usr
-cp -ra include %{buildroot}/usr
+%{__mkdir} -p %{buildroot}/usr/local/nodejs/20
+cp -ra bin %{buildroot}/usr/local/nodejs/20
+cp -ra lib %{buildroot}/usr/local/nodejs/20
+cp -ra include %{buildroot}/usr/local/nodejs/20
 
 # 文件列表
 %files
-%{_usr}/bin/node
-%{_usr}/bin/corepack
-%{_usr}/bin/npm
-%{_usr}/bin/npx
-%{_usr}/lib/node_modules
-%{_usr}/include/node
+%{_usr}/local/nodejs/20
 %doc
 
 %changelog

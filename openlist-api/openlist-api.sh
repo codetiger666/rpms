@@ -11,7 +11,7 @@ start)
         fi
     fi
     cd $PROGRAM_PATH
-    node ${APP_NAME}.js > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
+    /usr/local/nodejs/20/bin/nodejs ${APP_NAME}.js > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
     echo $! > $PROGRAM_PATH/$APP_NAME.pid
     ;;
 stop)
