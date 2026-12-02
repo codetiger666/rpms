@@ -30,6 +30,7 @@ moontvplus编译
 %setup -q
 
 %build
+export PATH=/usr/local/nodejs/20/bin:$PATH
 /usr/local/nodejs/20/bin/npm install pnpm -g || true
 /usr/local/nodejs/20/bin/pnpm install --frozen-lockfile
 /usr/local/nodejs/20/bin/pnpm run build
