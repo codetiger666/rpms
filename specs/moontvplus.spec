@@ -30,8 +30,7 @@ moontvplus编译
 %setup -q
 
 %build
-/usr/local/nodejs/20/bin/corepack enable || true
-/usr/local/nodejs/20/bin/corepack prepare pnpm@latest --activate || true
+/usr/local/nodejs/20/bin/npm install pnpm -g || true
 /usr/local/nodejs/20/bin/pnpm install --frozen-lockfile
 /usr/local/nodejs/20/bin/pnpm run build
 rm -rf node_modules
