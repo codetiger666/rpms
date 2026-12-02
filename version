@@ -11,7 +11,7 @@ openlist---4.2.10---OpenListTeam/OpenList---release---sed 's/v//'
 vaultwarden---1.37.5---dani-garcia/vaultwarden---release
 hysteria---2.14.0---apernet/hysteria---release---sed 's/v//' | sed 's/app\///'
 xray---26.11.9---XTLS/Xray-core---release---sed 's/v//'
-nodejs20---20.20.2---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v20\\."))][0].tag_name // empty | ltrimstr("v")')---new
+nodejs20---20.10.2---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v20\\."))][0].tag_name // empty | ltrimstr("v")')---new
 nodejs22---22.20.5---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v22\\."))][0].tag_name // empty | ltrimstr("v")')---new
 nodejs24---24.22.0---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v24\\."))][0].tag_name // empty | ltrimstr("v")')---new
 nodejs26---26.13.0---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v26\\."))][0].tag_name // empty | ltrimstr("v")')---new

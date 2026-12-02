@@ -24,6 +24,18 @@ nodejs20编译
 # 安装
 %install
 %{__mkdir} -p %{buildroot}/usr/local/nodejs/20
+sed -i '1c\
+#!/usr/bin/env /usr/local/nodejs/20/bin/node\
+process.env.PATH = "/usr/local/nodejs/20/bin:" + process.env.PATH;
+' lib/node_modules/npm/bin/npm-cli.js
+sed -i '1c\
+#!/usr/bin/env /usr/local/nodejs/20/bin/node\
+process.env.PATH = "/usr/local/nodejs/20/bin:" + process.env.PATH;
+' lib/node_modules/npm/bin/npx-cli.js
+sed -i '1c\
+#!/usr/bin/env /usr/local/nodejs/20/bin/node\
+process.env.PATH = "/usr/local/nodejs/20/bin:" + process.env.PATH;
+' lib/node_modules/corepack/dist/corepack.js
 cp -ra bin %{buildroot}/usr/local/nodejs/20
 cp -ra lib %{buildroot}/usr/local/nodejs/20
 cp -ra include %{buildroot}/usr/local/nodejs/20
