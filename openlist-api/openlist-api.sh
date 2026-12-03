@@ -1,6 +1,7 @@
 #!/bin/bash
 PROGRAM_PATH=$(dirname "$(realpath "$0")")
 APP_NAME=openlist-api
+NODE_PATH=/usr/local/nodejs/20
 
 case "$1" in
 start)
@@ -11,7 +12,8 @@ start)
         fi
     fi
     cd $PROGRAM_PATH
-    /usr/local/nodejs/20/bin/nodejs ${APP_NAME}.js > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
+    export PATH=${NODE_PATH}/bin:$PATH
+    ${NODE_PATH}/bin/node ${APP_NAME}.js > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
     echo $! > $PROGRAM_PATH/$APP_NAME.pid
     ;;
 stop)

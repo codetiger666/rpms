@@ -20,9 +20,11 @@ Requires:       nodejs20
 
 # 安装
 %install
-/usr/local/nodejs/20/bin/npm install
-/usr/local/nodejs/20/bin/npm install webpack webpack-cli
-/usr/local/nodejs/20/bin/npx webpack --mode production
+export NODE_PATH=/usr/local/nodejs/20
+export PATH=${NODE_PATH}/bin:$PATH
+${NODE_PATH}/bin/npm install
+${NODE_PATH}/bin/npm install webpack webpack-cli
+${NODE_PATH}/bin/npx webpack --mode production
 %{__mkdir} -p %{buildroot}/usr/local/openlist-api
 cp dist/bundle.js %{buildroot}/usr/local/openlist-api/openlist-api.js
 cp -ra public %{buildroot}/usr/local/openlist-api

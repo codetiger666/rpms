@@ -35,9 +35,11 @@ fi
 
 # 安装
 %install
-/usr/local/nodejs/20/bin/npm config set legacy-peer-deps true
-/usr/local/nodejs/20/bin/npm install
-/usr/local/nodejs/20/bin/npm run build
+export NODE_PATH=/usr/local/nodejs/20
+export PATH=${NODE_PATH}/bin:$PATH
+${NODE_PATH}/bin/npm config set legacy-peer-deps true
+${NODE_PATH}/bin/npm install
+${NODE_PATH}/bin/npm run build
 %{__mkdir} -p %{buildroot}/usr/local/electerm/app
 cp -ra * %{buildroot}/usr/local/electerm/app
 %{__install} -p -D -m 0644 %{SOURCE1} %{buildroot}%{_usr}/local/electerm/config

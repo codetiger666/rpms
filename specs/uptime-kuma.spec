@@ -33,9 +33,10 @@ fi
 
 # 安装
 %install
-/usr/local/nodejs/20/bin/npm install
-/usr/local/nodejs/20/bin/npm ci --production
-/usr/local/nodejs/20/bin/npm run download-dist
+export NODE_PATH=/usr/local/nodejs/20
+export PATH=${NODE_PATH}/bin:$PATH
+${NODE_PATH}/bin/npm ci --production
+${NODE_PATH}/bin/npm run download-dist
 %{__mkdir} -p %{buildroot}/usr/local/uptime-kuma/app
 cp -ra * %{buildroot}/usr/local/uptime-kuma/app
 %{__install} -p -D -m 0644 %{SOURCE1} %{buildroot}%{_usr}/local/uptime-kuma/config

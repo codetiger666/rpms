@@ -3,6 +3,7 @@
 APP_NAME=moontvplus
 # 应用运行目录
 PROGRAM_PATH=$(dirname "$(realpath "$0")")
+NODE_PATH=/usr/local/nodejs/20
 
 source $PROGRAM_PATH/config
 
@@ -21,7 +22,8 @@ start)
         fi
     fi
     cd ${PROGRAM_PATH}/app
-    /usr/local/nodejs/20/bin/pnpm start > $PROGRAM_PATH/$APP_NAME.log 2>&1 &
+    export PATH=${NODE_PATH}/bin:$PATH
+    ${NODE_PATH}/bin/pnpm start > $PROGRAM_PATH/$APP_NAME.log 2>&1 &
     echo $! > $PROGRAM_PATH/$APP_NAME.pid
     ;;
 stop)
