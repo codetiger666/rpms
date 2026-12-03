@@ -16,7 +16,7 @@ nodejs22---22.23.5---nodejs/node---release---echo $(curl -fsSL --retry 3 "https:
 nodejs24---24.23.0---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v24\\."))][0].tag_name // empty | ltrimstr("v")')---new
 nodejs26---26.14.0---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v26\\."))][0].tag_name // empty | ltrimstr("v")')---new
 uptime-kuma---2.5.13---louislam/uptime-kuma---release
-electerm---5.20.0---electerm/electerm---release---sed 's/v//'
+electerm---6.0.6---electerm/electerm---release---sed 's/v//'
 new-api---1.0.0-rc.52---QuantumNous/new-api---release---sed 's/v//'
 codetiger-util---1.0.1---codetiger666/rpms---release---echo '1.0.1'---new
 silo---RELEASE.2026-11-12T00-00-00Z---pgsty/silo---release
