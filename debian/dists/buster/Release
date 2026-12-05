@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: buster
+Components: main
+Date: Sat, 05 Dec 2026 11:26:15 +0000
+Label: CodeTiger debian Repository
+Origin: Codetiger
+Suite: buster
+MD5Sum:
+ 54b7c0177f61b70c986ac819de9a8d6d              166 Release
+ b9fae1e9997410d570615acba8a841d1             7444 main/binary-amd64/Packages
+ 8918f5def98af78efacd8503e61b2885             2661 main/binary-amd64/Packages.gz
+ 7ac29aa13990ff1e64c6890fc0c381b5             7444 main/binary-arm64/Packages
+ 4000fb2b6f3cda9b517819939e61912a             2662 main/binary-arm64/Packages.gz
+SHA1:
+ ea4bbce5e8a20869c918c10194b3eb9f5ce03d36              166 Release
+ 07274147643f98f613ec2b398aba0e62ec970e9d             7444 main/binary-amd64/Packages
+ d91549b9260a84b13c3ec726122d3a4ae49ee4c6             2661 main/binary-amd64/Packages.gz
+ 77cc89f308adc092b283adf9cd77e1a68e12a23f             7444 main/binary-arm64/Packages
+ aef89a0092f9d88ca24d1bc71f23188801435a42             2662 main/binary-arm64/Packages.gz
+SHA256:
+ 9c6c865115893cac444a1ba757626f27beade40530b311941bdc5cc5d6fdba2a              166 Release
+ 686b6d2a3d07274a632cf44e5728eb05d535a97965e2b6e41e2831db42209352             7444 main/binary-amd64/Packages
+ d8ecddecea4e23cad09a7eb95b2aae01ec7014e84ed733878be1bc14e13ba08b             2661 main/binary-amd64/Packages.gz
+ 928e1fe4728103716806aabf2c5fdb4ead4dfcd1460f094ffb6c4d561ca1519b             7444 main/binary-arm64/Packages
+ 147ac014b077a074acaa1dff61e39190fe6fb194c2e753fa72a095f12e7d6d1d             2662 main/binary-arm64/Packages.gz
+SHA512:
+ 077e8fa77278e3642a1f587268cdd7ec9e9ab2cfa8b1d1a1478e529998184085349efca8fc8728e9f18447340dc3407e3b49c78fe061dfd9cf35a98413bab8dc              166 Release
+ 8f0a55b091b89bf81c55e089b2aa1525e674daee3d21ab16d9c7708626fd69bdf5b9e1724e41a68dfa6899197f3a37d32444b88ac02c37686260a65f3ed4926f             7444 main/binary-amd64/Packages
+ 1ab33205f45d99e15ebb1ffb4be745219b9b75123a4dbc7faa7603730276deb0452b1b115d6662f298fb73217587e9f8012dd70e9715eb4a93cc271c106c9477             2661 main/binary-amd64/Packages.gz
+ 1d58ff4af284e3c6f1f4b33eda090847e0a08cb7e5e75721ee63feab07ee7a69345ebd0da2af6baf0341a745d857969f3b0931ca401aaf5efe6aca967fef2be2             7444 main/binary-arm64/Packages
+ 01c953ecabd705f3918cf683c941b436a064427c1945879ea9359844f084ad619a24df1c0c5f58fe767ca4227249f62d2801f1a8e0ad4c7b8f1056ac6d5c0c2f             2662 main/binary-arm64/Packages.gz
