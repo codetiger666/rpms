@@ -12,7 +12,7 @@ start)
             exit 0
         fi
     fi
-    ${APP_NAME} server --address ${MINIO_ADDRESS} --console-address ${MINIO_CONSOLE_ADDRESS} ${DATA_PATH} > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
+    ${APP_NAME} server --address ${SILO_ADDRESS} --console-address ${SILO_CONSOLE_ADDRESS} ${DATA_PATH} > ${PROGRAM_PATH}/${APP_NAME}.log 2>&1 &
     echo $! > $PROGRAM_PATH/$APP_NAME.pid
     ;;
 stop)
