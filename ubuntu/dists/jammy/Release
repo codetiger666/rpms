@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: jammy
+Components: main
+Date: Thu, 10 Dec 2026 16:59:34 +0000
+Label: CodeTiger ubuntu Repository
+Origin: Codetiger
+Suite: jammy
+MD5Sum:
+ fac2d42cc7d49342180ad8173f09fe83              164 Release
+ af2958fbe677e16e513ef003f8539375             4755 main/binary-amd64/Packages
+ e79583d3aaf7731bcc133205b57e4047             1772 main/binary-amd64/Packages.gz
+ 8aed6aa4dc1a4adae1c84d56aa3b8c91             4754 main/binary-arm64/Packages
+ f6f110dd922ee24090c00426482b10ac             1775 main/binary-arm64/Packages.gz
+SHA1:
+ 89e176cdd90a76d5a60c4027f8cff0c19b9fbdd5              164 Release
+ 8153eb87edf654fa192083b8f0c0b0a0e779a41f             4755 main/binary-amd64/Packages
+ 63d4ba82db31ea24005056e43d3443bbc2465242             1772 main/binary-amd64/Packages.gz
+ 9614cc6a48cd6b8a0ddb16b705503fab96acba28             4754 main/binary-arm64/Packages
+ 7b533d73f23a0da090814f1ee3a5b4abeff94dec             1775 main/binary-arm64/Packages.gz
+SHA256:
+ 9f140d99e1d208cb7ca95a6fb3669a4770fa2bdda26baa83eeccf2ff394fdc2f              164 Release
+ 883d8dbc0a4b9c70c20886b113619fc3893f4bddd39d1ba0b0a231f21ac70f6e             4755 main/binary-amd64/Packages
+ f414c209ae339579d4a0e6cbd329ab01dd2c16f418cbe74333ccd56051004a82             1772 main/binary-amd64/Packages.gz
+ eaf9ea81ad2178d31f54e5286ea771188c8572bde6597fa5cf88e19f938f8b9b             4754 main/binary-arm64/Packages
+ b44335256f557787226b42fd6bf4889dfbd3595b5ff94611b2351181cfd93d2c             1775 main/binary-arm64/Packages.gz
+SHA512:
+ 9d22701ce9c8809dc6373a264f2da959e6909ec719167844f6676fb40e65a7b5f91f2d0842e0dd10a5442bc6f17da08e8bf12684c076727069c1b9acbf29d039              164 Release
+ 0dc822750341b034f92d534363293064bab628b3dfeda6c5b6f410306c6680e634701b3288f2d896f2a03bba361c9ad66d6dc23ef16c1a17e033395ece25c268             4755 main/binary-amd64/Packages
+ 7c61555d7c0f3279b779580f1d7f97ede73c2a08c613811bbefd5df510185456609082a2272f97ea9e146355711b3ca5c5292419ef7c5aa63a780261c7343b29             1772 main/binary-amd64/Packages.gz
+ 3c2aa8910cd13eda847d739801385ae4f03cbd1406c10549ab91fd77b78274ad93e3c6d45084f72a2d006323903c96f4bb36e09a95ca56347cb099b1c8c51882             4754 main/binary-arm64/Packages
+ 5c5f42c821ef5cf7f471212da2cd7bfd09201febc055836717a09993db9d89b5a006fe7fe595ec2dd07fe728ffb22c916ada35732bbe7daa4e48b0d4ce03c004             1775 main/binary-arm64/Packages.gz

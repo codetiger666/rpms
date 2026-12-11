@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: rolling
+Components: main
+Date: Thu, 10 Dec 2026 16:59:35 +0000
+Label: CodeTiger ubuntu Repository
+Origin: Codetiger
+Suite: rolling
+MD5Sum:
+ ac56520f9de01573b69e24b1e2d0f8c3              168 Release
+ ee736d4e97e825295b19460a2aaec2b8             4735 main/binary-amd64/Packages
+ f21974d6405966857bf1c28c3c34cb3b             1779 main/binary-amd64/Packages.gz
+ 0c6f6ce915a3d26e3c852db83aeb77b7             4735 main/binary-arm64/Packages
+ 401cca074f0015b1162e4b7875958456             1781 main/binary-arm64/Packages.gz
+SHA1:
+ 17222b6b54df0661a97d1fedd72a7b45f44d80bb              168 Release
+ 2ee0e8cc18a3a3cc13f9e267b62c9639dd2446a3             4735 main/binary-amd64/Packages
+ 10fa3c3cb14f78a4536d82ab0014d65e4629a2dc             1779 main/binary-amd64/Packages.gz
+ 972e911ecf2dbbae102f49a0683cb0a90db817e7             4735 main/binary-arm64/Packages
+ e728a3a293da93e0687e09e407ff74a4da1be3d7             1781 main/binary-arm64/Packages.gz
+SHA256:
+ d1d18489ae9a42109bbfa34cac2f807c1a29c37b1d2ac96d2e620d077d78bcff              168 Release
+ 78e608534f05e6a89c2960db87b504b0a427f8dcd94dccf15e4ba542617e9c51             4735 main/binary-amd64/Packages
+ 81aee1cded99418aedfb98f39b5b60ca01cf4d8d23f26c3c400875bd0f9dbeba             1779 main/binary-amd64/Packages.gz
+ 37f58ce4f7b75af2ca886d9f5569c59eebf1f8288324a69c9709df54d78eaddb             4735 main/binary-arm64/Packages
+ 7d50c3515d10ccb5021e052644cde782931405cd45ddf155908f9fa173112664             1781 main/binary-arm64/Packages.gz
+SHA512:
+ d88a75045248271e0d53e5c90d02265b2818e7d631d93fd34c1c08e345225e7de64870f321a267e2e371d88f138735a61164e7cdf5809f84b40adb19b13a3fcd              168 Release
+ 41df86b71ae134832dc2cb5186cddcfb1350027b9b8619da651f1e62fee67790c4c62a22ac4c5588576cbf13d99a94ba8e8970a4e25cbe2629b1c701b2bae24a             4735 main/binary-amd64/Packages
+ af0954995ba73a5abba70e1a9df3327ec4b78169759afffebd9c0d50deb1b28bcae343246c2ae36f5a5a0bdaa5f5c1c11ecca3f012b437ecfc36227e4c63f170             1779 main/binary-amd64/Packages.gz
+ 9980087c458fd79b0dc2fba4a14fb52025aa1378e829250abcfb4d87316117812265c0e26f05809867e697c2dd7841d2d7a640d157c5b494310ef3d42ce94a72             4735 main/binary-arm64/Packages
+ 9165e7da1fbe833f894ce99d8208b2cf3c8788e7d5af93e29181c2a7117fcc8217ccd0245137dc65a4f22237496e4de519fffb6e2082a9ec3e69b9f6a8e38425             1781 main/binary-arm64/Packages.gz
