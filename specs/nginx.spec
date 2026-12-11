@@ -17,6 +17,8 @@ Source6:        proxy.conf
 Source7:        websocket.conf
 Source8:        real_ip_cloudflare.conf
 Source9:        ssl.conf
+Source10:       proxy_cache.conf
+
 
 BuildRequires:  gcc make zlib-devel libxml2-devel libxslt-devel gd-devel geoip-devel libatomic_ops-devel openssl-devel
 # release 10
@@ -67,6 +69,7 @@ mkdir  -p %{buildroot}%{prefix}/conf/conf.d
 %{__install} -p -D -m 0644 %{SOURCE7} %{buildroot}%{prefix}/conf/websocket.conf
 %{__install} -p -D -m 0644 %{SOURCE8} %{buildroot}%{prefix}/conf/real_ip_cloudflare.conf
 %{__install} -p -D -m 0644 %{SOURCE9} %{buildroot}%{prefix}/conf/ssl.conf
+%{__install} -p -D -m 0644 %{SOURCE10} %{buildroot}%{prefix}/conf/proxy_cache.conf
 
 
 # 安装前准备

@@ -11,6 +11,7 @@ program_init(){
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/stream.conf.example > stream.conf.example
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/ssl.conf.example > ssl.conf.example
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/proxy.conf > proxy.conf
+  sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/proxy_cache.conf > proxy_cache.conf
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/websocket.conf > websocket.conf
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/real_ip_cloudflare.conf > real_ip_cloudflare.conf
   sudo curl https://raw.githubusercontent.com/codetiger666/linux/master/scripts/linux/nginx/ssl.conf > ssl.conf
@@ -20,6 +21,7 @@ program_init(){
   sudo /bin/cp stream.conf.example openresty/debian/
   sudo /bin/cp ssl.conf.example openresty/debian/
   sudo /bin/cp proxy.conf openresty/debian/
+  sudo /bin/cp proxy_cache.conf openresty/debian/
   sudo /bin/cp websocket.conf openresty/debian/
   sudo /bin/cp real_ip_cloudflare.conf openresty/debian/
   sudo /bin/cp ssl.conf openresty/debian/
