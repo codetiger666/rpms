@@ -8,7 +8,7 @@ frp---0.72.1---fatedier/frp---release---sed 's/v//'
 gitea---28.4.0---go-gitea/gitea---release---sed 's/v//'
 forgejo---17.0.3---forgejo/forgejo---release---curl -s https://code.forgejo.org/api/v1/repos/forgejo/forgejo/releases/latest | jq -r '.tag_name' | sed 's/v//'---new
 openlist---4.2.10---OpenListTeam/OpenList---release---sed 's/v//'
-vaultwarden---1.37.4---dani-garcia/vaultwarden---release
+vaultwarden---1.37.5---dani-garcia/vaultwarden---release
 hysteria---2.13.0---apernet/hysteria---release---sed 's/v//' | sed 's/app\///'
 xray---26.11.8---XTLS/Xray-core---release---sed 's/v//'
 nodejs20---20.20.1---nodejs/node---release---echo $(curl -fsSL --retry 3 "https://api.github.com/repos/nodejs/node/releases?per_page=1000" | jq -r '[.[] | select(.tag_name | test("^v20\\."))][0].tag_name // empty | ltrimstr("v")')---new
