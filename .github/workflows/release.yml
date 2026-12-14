@@ -126,7 +126,7 @@ jobs:
               exit 0
               ;;
           esac
-          centos=`docker run -itd -v $(pwd)/rpm:/opt ghcr.io/codetiger666/images/rocky:${{ matrix.release }}`
+          centos=`docker run -itd -v $(pwd)/rpm:/opt ghcr.io/codetiger666/images/almalinux:${{ matrix.release }}`
           echo "export centos=$centos" >> $HOME/.profile
           source $HOME/.profile
           docker cp $GITHUB_WORKSPACE/.rpmmacros $centos:/root/.rpmmacros
@@ -256,7 +256,7 @@ jobs:
           done
           echo "rpms_size=$size" >> $GITHUB_OUTPUT
           rm -rf $GITHUB_WORKSPACE/artifacts
-          rpms=`docker run -itd -v $GITHUB_WORKSPACE:/centos_rpms ghcr.io/codetiger666/images/rocky:9`
+          rpms=`docker run -itd -v $GITHUB_WORKSPACE:/centos_rpms ghcr.io/codetiger666/images/almalinux:9`
           if [ "$size" -gt 104857600 ]; then
             for release in "${releases[@]}"; do
             for arch in "${archs[@]}"; do
