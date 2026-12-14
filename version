@@ -7,7 +7,7 @@ openssh---10.6.P2---openssh/openssh-portable---tag---sed 's/V_//g; s/_/./g'
 frp---0.72.1---fatedier/frp---release---sed 's/v//'
 gitea---28.4.0---go-gitea/gitea---release---sed 's/v//'
 forgejo---17.0.3---forgejo/forgejo---release---curl -s https://code.forgejo.org/api/v1/repos/forgejo/forgejo/releases/latest | jq -r '.tag_name' | sed 's/v//'---new
-openlist---4.2.9---OpenListTeam/OpenList---release---sed 's/v//'
+openlist---4.2.10---OpenListTeam/OpenList---release---sed 's/v//'
 vaultwarden---1.37.4---dani-garcia/vaultwarden---release
 hysteria---2.13.0---apernet/hysteria---release---sed 's/v//' | sed 's/app\///'
 xray---26.11.8---XTLS/Xray-core---release---sed 's/v//'
