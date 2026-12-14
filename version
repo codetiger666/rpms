@@ -20,7 +20,7 @@ electerm---6.5.8---electerm/electerm---release---sed 's/v//'
 new-api---1.0.0-rc.52---QuantumNous/new-api---release---sed 's/v//'
 codetiger-util---1.0.1---codetiger666/rpms---release---echo '1.0.1'---new
 silo---RELEASE.2026-12-07T07-00-00Z---pgsty/silo---release
-openlist-api---4.0.0---OpenListTeam/OpenList-APIPages---release---sed 's/v//'
+openlist-api---4.1.0---OpenListTeam/OpenList-APIPages---release---sed 's/v//'
 xxl-job-admin---3.0.0---codetiger666/xxl-job---release---sed 's/v//'
 zashboard---3.29.0---Zephyruso/zashboard---release---sed 's/v//'
 rustfs---1.0.6---rustfs/rustfs---release
