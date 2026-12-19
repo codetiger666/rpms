@@ -1,0 +1,194 @@
+Package: nginx
+Version: 100:1.31.11-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 2470
+Depends: libc6 (>= 2.28), libcrypt1 (>= 1:4.1.0), libgd3 (>= 2.1.0~alpha~), libgeoip1 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl1.1 (>= 1.1.1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/bullseye/main/binary-amd64/nginx_1.31.11-1_amd64.deb
+Size: 593140
+MD5sum: 35f49e5b8bfc7c5bd7b9f7bc38de6d2c
+SHA1: 5d3e206cccb4af3711c9461f1bb453222bc2a0ab
+SHA256: 7dc097d39c7fb2b4d7c52a69514f83d2595be5746004189bd965163884a4b54f
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: nginx ("engine x") is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. Originally written by Igor Sysoev and distributed under the 2-clause BSD License.
+
+Package: nginx-dbgsym
+Source: nginx
+Version: 100:1.31.11-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 251
+Depends: nginx (= 100:1.31.11-1)
+Filename: dists/bullseye/main/binary-amd64/nginx-dbgsym_1.31.11-1_amd64.deb
+Size: 50000
+MD5sum: 8d9d80a4a06a1fd961163a0cffa22f42
+SHA1: 91cc033a6700cecb6b23587a24abae272edc5923
+SHA256: 970da99f0d783f7f9f2824699bb8b2c2d45819fe499d57dd3ed1aa62d282b04b
+Section: debug
+Priority: optional
+Description: debug symbols for nginx
+Build-Ids: e4d8268ee43733221fe14db5a915858194d1b25d
+
+Package: openresty
+Version: 100:1.31.9.1-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 10166
+Depends: libc6 (>= 2.29), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl1.1 (>= 1.1.1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/bullseye/main/binary-amd64/openresty_1.31.9.1-1_amd64.deb
+Size: 2125504
+MD5sum: 7616a2216f1ba06b5adfcda37b6b45aa
+SHA1: d2d5aa0c6bd3ef9ee06c12ae5e649a45f1adf756
+SHA256: be924deafa0fae5715b8987b80eb55f52fc10781f5a4d4ab41d66a6d44009ad0
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenResty self-compiled package
+ OpenResty is a full-fledged web platform that integrates the standard
+ Nginx core, LuaJIT, many carefully written Lua libraries, lots of
+ high quality 3rd-party Nginx modules, and most of their external
+ dependencies. This package is a self-compiled version with additional
+ modules including ngx_upstream_jdomain and nginx-upstream-dynamic-servers.
+
+Package: openresty-dbgsym
+Source: openresty
+Version: 100:1.31.9.1-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 3046
+Depends: openresty (= 100:1.31.9.1-1)
+Filename: dists/bullseye/main/binary-amd64/openresty-dbgsym_1.31.9.1-1_amd64.deb
+Size: 2590620
+MD5sum: aff2087d4c681d5037be32c7a4e82448
+SHA1: 6fb49421b4c1f426cc0b9356c9e23a55989eef66
+SHA256: b77950588dcb8a2fffe2bcca2918a9c1514ec9b28f855d5703e428ae9cbf367d
+Section: debug
+Priority: optional
+Description: debug symbols for openresty
+Build-Ids: 29da7a2169ef1f9ec9fc05c3af1000443076a023 2e9217c97fc5d11468669ef19f7f009f7a657eda 7d9adb82d087bf5b814cded84204c814706ded1b 8e0f38b9529ce81f79b03aa225e805849ca692d0 8ee99bb15db71501d76dda4ca54843dd16c1507b b810e7b1a2467d7207e97a76d5003b08b3eba887 d3460bb90f16b061a7d6e0cefa071bffc34c2369
+
+Package: openssh
+Version: 100:10.6.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 1526
+Depends: libc6 (>= 2.26), libselinux1 (>= 3.1~), openssh-openssl-libs
+Filename: dists/bullseye/main/binary-amd64/openssh_10.6.P2-1_amd64.deb
+Size: 345352
+MD5sum: 0b6bfd758c86648e5259a9c5b114666c
+SHA1: c540a948da057c4fa631264f6d2b63454c637368
+SHA256: afc79c76253a3e9de6c26fe8e2c2f48da469ecf4f0f3d6f21b074a231b9f75fd
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh编译
+
+Package: openssh-client
+Source: openssh
+Version: 100:10.6.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 4880
+Depends: openssh (= 100:10.6.P2-1), openssh-openssl-libs (= 100:10.6.P2-1)
+Filename: dists/bullseye/main/binary-amd64/openssh-client_10.6.P2-1_amd64.deb
+Size: 848124
+MD5sum: 8e2eabcbdad6e50aa959d114cdbf44d6
+SHA1: 101871a6c13cdb972e9a54460e37262b1c5ce7ba
+SHA256: 5cc48f6a0ff4b53d9f86179e4b11b5edde8bce5ccbf5a7adcec55f2c54ef7cd8
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-clients编译
+
+Package: openssh-openssl-libs
+Source: openssh
+Version: 100:10.6.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 9659
+Filename: dists/bullseye/main/binary-amd64/openssh-openssl-libs_10.6.P2-1_amd64.deb
+Size: 2548872
+MD5sum: c75782b32aed3d06bc2a647f19ba24b3
+SHA1: 0f1ed5de0f05c114aef29a0cff3ba17a1a332aba
+SHA256: ebc81ef8730eab9ab8b91295754d12f9859e3e7fde14d7eeaa9b86cc2ab09fba
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenSSL libraries for openssh (custom rpath build)
+
+Package: openssh-openssl-libs-dbgsym
+Source: openssh
+Version: 100:10.6.P2-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 8574
+Depends: openssh-openssl-libs (= 100:10.6.P2-1)
+Filename: dists/bullseye/main/binary-amd64/openssh-openssl-libs-dbgsym_10.6.P2-1_amd64.deb
+Size: 7816636
+MD5sum: e7fad75aebb2a8d0468eebbf35c1f692
+SHA1: f8271395a25737eed920aed83a21a84bc9d7f587
+SHA256: c4d34f21f1b1fc77e9689356103d97f8263447180555a57d2f2f966b8d9a8c2b
+Section: debug
+Priority: optional
+Description: debug symbols for openssh-openssl-libs
+Build-Ids: 1815ba092a17daf79958b0567249a4ccee5a5823 42f35778d3feb78ecb5481862fbbe9d2012255c6
+
+Package: openssh-server
+Source: openssh
+Version: 100:10.6.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 4013
+Depends: openssh-client (= 100:10.6.P2-1)
+Filename: dists/bullseye/main/binary-amd64/openssh-server_10.6.P2-1_amd64.deb
+Size: 710480
+MD5sum: e56bf50a2f93c3966eb4530364b33962
+SHA1: b286cd4a80c44750672e7e4fb82d3767847faf25
+SHA256: 7e7415d6d590988f38eb662232aaf73b280f31a04cc05b7dd006a0f0f05ee0f9
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-server编译
+
+Package: redis
+Version: 100:8.12.2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 7320
+Depends: libc6 (>= 2.29), libssl1.1 (>= 1.1.1), libsystemd0
+Filename: dists/bullseye/main/binary-amd64/redis_8.12.2-1_amd64.deb
+Size: 1969752
+MD5sum: 546cd3f6018b89f6e923e8404cc7d035
+SHA1: 9a5ba4b652764b64d9621598c8064c1e387d8301
+SHA256: dc543560e2d914fb20ec33d58663ec9036f39bc7b99c65d4bc16c818cf3cea19
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: Redis self-compiled package
+ Redis is an open-source, in-memory data structure store, used as a
+ database, cache, and message broker. This package is a self-compiled
+ version from source.
+
+Package: redis-dbgsym
+Source: redis
+Version: 100:8.12.2-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 14088
+Depends: redis (= 100:8.12.2-1)
+Filename: dists/bullseye/main/binary-amd64/redis-dbgsym_8.12.2-1_amd64.deb
+Size: 11728584
+MD5sum: 04e62badd9e725b8f93de4349f1ea180
+SHA1: efc7fe27c5e81762de8dbe0d60bd0c09d721982e
+SHA256: d7c0245ea97eca7011d3ac2989193f060be770f2acf1781bd6f7b09b4a7f59c6
+Section: debug
+Priority: optional
+Description: debug symbols for redis
+Build-Ids: 1486a48fa56fe784985bdeb847bea52d7ba36212 3e2c2f48539e61d2e3dfd86a7315eb2f201311e5 8ab86694eae513233d1db35f07c43118f0123342
+
