@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: bookworm
+Components: main
+Date: Tue, 29 Dec 2026 10:22:47 +0000
+Label: CodeTiger debian Repository
+Origin: Codetiger
+Suite: bookworm
+MD5Sum:
+ 7bdaa893e72263965b8d9c7dfe2edd87              170 Release
+ 48ed4dfbcacb44e8cf74f0462c613c8f             7552 main/binary-amd64/Packages
+ 007d71189b461db23c4eb16c0c226698             2687 main/binary-amd64/Packages.gz
+ 6b31043c961e5d9b566c14a6d545bac6             7552 main/binary-arm64/Packages
+ 5f3ccee5b5c99ef03832d431a8ab8854             2688 main/binary-arm64/Packages.gz
+SHA1:
+ f442827d56cb4db84721675bbdd80d51bdd2fa0e              170 Release
+ 8f0650d87caccc602b3eab1f3a279e673cda6b3c             7552 main/binary-amd64/Packages
+ b0ae809f58caf4ebb2df8861257a3e7501dd4035             2687 main/binary-amd64/Packages.gz
+ 0199fa775ba798dfb9636af585e2817207ed0899             7552 main/binary-arm64/Packages
+ 7c39ff391cc48c1c135a818e65963fe96aeb4f0d             2688 main/binary-arm64/Packages.gz
+SHA256:
+ 2b29d668965acf75f39172900776dab6ece46fd69f158d7451ad34420e7c8eb1              170 Release
+ 1546191dc3f7bcff391df3a17257241e62869bf831d6a259bc5eb4b7f2ba50e0             7552 main/binary-amd64/Packages
+ 4f02305f7197a9e5446f704e793044e368fd362832182f0f199ce601c4393dce             2687 main/binary-amd64/Packages.gz
+ cd925379151fdf5dc9b36f19a027eb984fde76cf27cd3eac01c469286abb5643             7552 main/binary-arm64/Packages
+ 1f3c89ace6055329186ff823e83ffc685dc7850a82f6184e7ea56f10f38c95d2             2688 main/binary-arm64/Packages.gz
+SHA512:
+ 7a648e318976552b59ae1f93c61bd5e4458dd089c1ecca7376c6741f118ace15ce9a9a8c806dbacc2947c7300057126b6d002b33071f2e15341b19f388404126              170 Release
+ 3ef60aeca0ce5108ccbd5d262d60479651e597b0bf24ebec728cf8cf9ab8a1ce94318df09ca7032635225820f7505c54da2d5c3dd9ad15ad9d385bfe56852986             7552 main/binary-amd64/Packages
+ 4fff381020c3aeec5e10d7e38766f1f98af0d190009b2c563532f21a2492e0fb11c33bbdf97b89a7d5b7fa98e69b1c84fe016d601ee8664abd454c03d355477f             2687 main/binary-amd64/Packages.gz
+ 48351154e270dd8e3dad41df5f55c84d1409bb7be5f5a0365691473e8f51cda3b8618c059f26c03d2da9e9116bd268997fc84c229e56b26b2c26ba1d0a318a9d             7552 main/binary-arm64/Packages
+ 06ae9dbd3952e59da1394392b901c88912e3f02c58f3198f71f9a77076d7ece0af121015b1eab516de338e1a485e27f81c5bf2ceda8d68ddeb85d284249c5952             2688 main/binary-arm64/Packages.gz

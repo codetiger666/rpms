@@ -1,0 +1,194 @@
+Package: nginx
+Version: 100:1.31.11-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 2552
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/trixie/main/binary-arm64/nginx_1.31.11-1_arm64.deb
+Size: 538024
+MD5sum: e731bc9461699fcf7e3007ba89b3db39
+SHA1: fed28f98b86ab4488d74034478c367e4e6d8b5a7
+SHA256: b40f3df88229f5f019438fecda0a977a73b823dc266eb7078695ea0c919c99b0
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: nginx ("engine x") is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. Originally written by Igor Sysoev and distributed under the 2-clause BSD License.
+
+Package: nginx-dbgsym
+Source: nginx
+Version: 100:1.31.11-1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 2472
+Depends: nginx (= 100:1.31.11-1)
+Filename: dists/trixie/main/binary-arm64/nginx-dbgsym_1.31.11-1_arm64.deb
+Size: 53048
+MD5sum: e6b2fbc130aadd1fc06e645ddade0f65
+SHA1: 1587c573f15468c0e4af7971a3a6287488b64719
+SHA256: 8db02cec22c92f8319f7ec2a43c06d0f73671cf4b90271bfe804c76b8f5b780c
+Section: debug
+Priority: optional
+Description: debug symbols for nginx
+Build-Ids: 801f68ce824ec15bfeb8aba811df1f2f411213c3
+
+Package: openresty
+Version: 100:1.31.9.1-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 10246
+Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 4.2), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/trixie/main/binary-arm64/openresty_1.31.9.1-1_arm64.deb
+Size: 2040476
+MD5sum: 7118d0878b4d381633970b0febe0af60
+SHA1: f724c9e2739a90f3916657383dc629a09ef86f33
+SHA256: b470c518f00d9e3bcd10c4c2c3c3e3dbf2a332972b6c65b312e6c5d78f26c11c
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenResty self-compiled package
+ OpenResty is a full-fledged web platform that integrates the standard
+ Nginx core, LuaJIT, many carefully written Lua libraries, lots of
+ high quality 3rd-party Nginx modules, and most of their external
+ dependencies. This package is a self-compiled version with additional
+ modules including ngx_upstream_jdomain and nginx-upstream-dynamic-servers.
+
+Package: openresty-dbgsym
+Source: openresty
+Version: 100:1.31.9.1-1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 5840
+Depends: openresty (= 100:1.31.9.1-1)
+Filename: dists/trixie/main/binary-arm64/openresty-dbgsym_1.31.9.1-1_arm64.deb
+Size: 2582544
+MD5sum: c6d43a187a860a5d5fd2fd2105067ef0
+SHA1: 27c2bbe8b685a5b9cddc2dec1ca455a29a43e48d
+SHA256: efa08c5949876d7ca08fe634389cdd8d564d86d552fce2609ab91c8822a4d273
+Section: debug
+Priority: optional
+Description: debug symbols for openresty
+Build-Ids: 509f7b081c0eafd21b8af78b7eb0de8f9bd20252 6e8bb647669eb63db0f0b5c7c46be48dfc6c762c 7a93f07308662f39694cecd6c25b69eba8c44a38 98fe82f5b278d16697594e5fa28deda2215b8ead 9cdf2ed7cc081863cba3e8e1468ee9cecc9e8994 9ced83e527a24f30ca49f5737df8ef432f6b16d9 bfb77ab02e63cf888f77c19da8e79ccb91640bfa
+
+Package: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 1776
+Depends: libc6 (>= 2.38), libselinux1 (>= 3.1~), openssh-openssl-libs
+Filename: dists/trixie/main/binary-arm64/openssh_10.7.P2-1_arm64.deb
+Size: 405668
+MD5sum: 55b1836f795343b905c03e01e174ca4a
+SHA1: c760edace4b25ed1686e8043a3fe43d0854c4eb2
+SHA256: d07ed03165e1402157f0be0bbb0d3afb952faab55909a8784c2421b64cb02bf4
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh编译
+
+Package: openssh-client
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 6135
+Depends: openssh (= 100:10.7.P2-1), openssh-openssl-libs (= 100:10.7.P2-1)
+Filename: dists/trixie/main/binary-arm64/openssh-client_10.7.P2-1_arm64.deb
+Size: 874892
+MD5sum: 51aefbcf07be6a0adaad801a32ab6a97
+SHA1: db69b40f50e1a3cdd877d4de3337067e556da660
+SHA256: 84e4465f48c10291b9ff114028f484c80e25a6209f07f535405109f60c2f8e7c
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-clients编译
+
+Package: openssh-openssl-libs
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 9534
+Filename: dists/trixie/main/binary-arm64/openssh-openssl-libs_10.7.P2-1_arm64.deb
+Size: 2937740
+MD5sum: 399395f5d039ea264827bef707edd554
+SHA1: 73a9372701eab447d2743f0acf2aafac9671e72b
+SHA256: 34ba692df03a3447cb7f5541b97b74003ceab0b5da7ffc788fd1172d37b007ee
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenSSL libraries for openssh (custom rpath build)
+
+Package: openssh-openssl-libs-dbgsym
+Source: openssh
+Version: 100:10.7.P2-1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 8508
+Depends: openssh-openssl-libs (= 100:10.7.P2-1)
+Filename: dists/trixie/main/binary-arm64/openssh-openssl-libs-dbgsym_10.7.P2-1_arm64.deb
+Size: 7699796
+MD5sum: 8b5ee5a100e6208c8e026809df945b0c
+SHA1: 98eb69ae9bceabfc6de014fd95190f84a36911ac
+SHA256: 72075aeefbf72bda836567c3e1fabfdf4cf18eabee789619b3adb55714761f95
+Section: debug
+Priority: optional
+Description: debug symbols for openssh-openssl-libs
+Build-Ids: 38409002785b44c22e05f8b14ca7f1b40a3d4cb3 64ce1503ffe0953e4d9da7639871e171f0f644e6
+
+Package: openssh-server
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 5122
+Depends: openssh-client (= 100:10.7.P2-1)
+Filename: dists/trixie/main/binary-arm64/openssh-server_10.7.P2-1_arm64.deb
+Size: 749496
+MD5sum: 9b15dc2222a270e3f0a32c4f0af8cf4f
+SHA1: 43191279bc5fe6dcc4600d1a323b2a46641d4020
+SHA256: 3b7bc3b52e9b39b041c554944b482b6cc2a1a13cf749518d4e4abcba80b7c967
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-server编译
+
+Package: redis
+Version: 100:8.12.2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 7089
+Depends: libc6 (>= 2.38), libssl3t64 (>= 3.0.0), libsystemd0
+Filename: dists/trixie/main/binary-arm64/redis_8.12.2-1_arm64.deb
+Size: 1859532
+MD5sum: 5439cc84196938fcfc2ae47fffab401e
+SHA1: dc8832c566a3e4b85a0f98a408dc520d97411b22
+SHA256: 0056d64ab1e027b7613002181c19dea1087d397ed14ef033aed79c4e678ac5a3
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: Redis self-compiled package
+ Redis is an open-source, in-memory data structure store, used as a
+ database, cache, and message broker. This package is a self-compiled
+ version from source.
+
+Package: redis-dbgsym
+Source: redis
+Version: 100:8.12.2-1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 19853
+Depends: redis (= 100:8.12.2-1)
+Filename: dists/trixie/main/binary-arm64/redis-dbgsym_8.12.2-1_arm64.deb
+Size: 11509316
+MD5sum: 8598d411e3ad6072f01d06f1bb3d936b
+SHA1: 71f63482ac98f33948742546986d78bc17300fe1
+SHA256: 813447c05e218f21143caabebffd202846852cb7ae317f17542aaee4a67aadca
+Section: debug
+Priority: optional
+Description: debug symbols for redis
+Build-Ids: 314e550157500403d370ee5e4c0077513acfe6d1 a958b702e5e2dd1315c53b174fa49227fae3e9a6 d6eb84a9d4644abb1ad889c6432a4b9ed36164cf
+

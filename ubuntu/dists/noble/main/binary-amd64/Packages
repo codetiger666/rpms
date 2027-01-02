@@ -1,0 +1,122 @@
+Package: nginx
+Version: 100:1.31.11-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 2499
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/noble/main/binary-amd64/nginx_1.31.11-1_amd64.deb
+Size: 576634
+MD5sum: d14b8766c7d1dcd9067cf4cc7aee9311
+SHA1: 2205a0129d65ce47d64d7cb039c1b61bf731b621
+SHA256: cbefb1023204b0961f3d79f3936448f3ed8fc75c013c49f12f221427454dd026
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: nginx ("engine x") is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. Originally written by Igor Sysoev and distributed under the 2-clause BSD License.
+
+Package: openresty
+Version: 100:1.31.9.1-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 10223
+Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/noble/main/binary-amd64/openresty_1.31.9.1-1_amd64.deb
+Size: 2263824
+MD5sum: db429556a8550b6c59515c5f6316a341
+SHA1: 383079afb4bf391e3bd8bd5ae234453ffa4a1ae7
+SHA256: 70fe973ee11a88757adbcc04851bbf648989fc95a2ce5b537182698a09d4f5e5
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenResty self-compiled package
+ OpenResty is a full-fledged web platform that integrates the standard
+ Nginx core, LuaJIT, many carefully written Lua libraries, lots of
+ high quality 3rd-party Nginx modules, and most of their external
+ dependencies. This package is a self-compiled version with additional
+ modules including ngx_upstream_jdomain and nginx-upstream-dynamic-servers.
+
+Package: openssh
+Version: 100:10.7.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 1579
+Depends: libc6 (>= 2.38), libselinux1 (>= 3.1~), openssh-openssl-libs
+Filename: dists/noble/main/binary-amd64/openssh_10.7.P2-1_amd64.deb
+Size: 243450
+MD5sum: d5f00754146f8514ad06b01f6a2d23a4
+SHA1: 6e4de9b89328e6df92fcfc92c90fc7b809bee1cd
+SHA256: b17bde0a57379a4eed35e25e0aee6d2d3be47f8c899a3df591395b76e7056a14
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh编译
+
+Package: openssh-client
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 5790
+Depends: openssh (= 100:10.7.P2-1), openssh-openssl-libs (= 100:10.7.P2-1)
+Filename: dists/noble/main/binary-amd64/openssh-client_10.7.P2-1_amd64.deb
+Size: 817064
+MD5sum: 25facc24f2430662d922bae55df14f0a
+SHA1: 6689c0e2dcef56713db42bf19d9335b704cb038a
+SHA256: 75d48477d0e016e82203e0d31e81d7169af602796c5dbe35a769f977ede6b253
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-clients编译
+
+Package: openssh-openssl-libs
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 9366
+Filename: dists/noble/main/binary-amd64/openssh-openssl-libs_10.7.P2-1_amd64.deb
+Size: 2561992
+MD5sum: 0b29f316b647e6ba65b5ea709c66ae6c
+SHA1: 17c9ad8c265dcb3e8ad310a8f4551d3a1600cd3b
+SHA256: b6eac54d8c58dfce4fafe310f1cf7ec99e4cd6a6e74ae106613698141d1a97a5
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenSSL libraries for openssh (custom rpath build)
+
+Package: openssh-server
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 4809
+Depends: openssh-client (= 100:10.7.P2-1)
+Filename: dists/noble/main/binary-amd64/openssh-server_10.7.P2-1_amd64.deb
+Size: 663282
+MD5sum: 55a4abdcb47286a028b0c8efe9bae13b
+SHA1: bceef9a1027a8b98850cd87916a0595ae98f8c97
+SHA256: 310ee1d00984bd4c838492e5fdf1644d7162e350c77e91fc917d7c94d0a238a5
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-server编译
+
+Package: redis
+Version: 100:8.12.2-1
+Architecture: amd64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 7237
+Depends: libc6 (>= 2.38), libssl3t64 (>= 3.0.0), libsystemd0
+Filename: dists/noble/main/binary-amd64/redis_8.12.2-1_amd64.deb
+Size: 2107358
+MD5sum: e62c2d9fc9831e78c92450ba8ede788f
+SHA1: 918e71b3cdfadb32ded8e3ff6b019db76d277f55
+SHA256: 39a8d85a980862fea5c8aec617bfd72d4ec2f4c9ac3fc5394a697daba5cf1af5
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: Redis self-compiled package
+ Redis is an open-source, in-memory data structure store, used as a
+ database, cache, and message broker. This package is a self-compiled
+ version from source.
+

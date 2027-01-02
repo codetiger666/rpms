@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Tue, 29 Dec 2026 10:22:48 +0000
+Label: CodeTiger debian Repository
+Origin: Codetiger
+Suite: trixie
+MD5Sum:
+ ac580749c9ddf377b9b6ce1fb9635a5a              166 Release
+ 4e7b8a541746aad4c9596708b822cf74             7545 main/binary-amd64/Packages
+ b901cb18dd933abc6bfd3ad0680506fa             2684 main/binary-amd64/Packages.gz
+ d7f8d393d75bae7fc6bd2f9b7975e341             7546 main/binary-arm64/Packages
+ ccd8e6a990937a958c50bd2c9b34b868             2690 main/binary-arm64/Packages.gz
+SHA1:
+ 099c2d3790e3b89cd8d9cb5af8d0af03a5dc0216              166 Release
+ 1b2ec158542490129fca90a1594944b756eb33c5             7545 main/binary-amd64/Packages
+ ac50092d60960d2d6011188030523eacebe5c272             2684 main/binary-amd64/Packages.gz
+ 43de9c03a3c7dbb58f2885252e8b9bffb73ac64b             7546 main/binary-arm64/Packages
+ f4305da35ab60a5abb49e228404463deaa01f6ea             2690 main/binary-arm64/Packages.gz
+SHA256:
+ 0e2ab4ebc372f1a80783fcf60f042250c9bf33668a818ab81068598b33f8e0aa              166 Release
+ c2e4562883a510a32a86376118f05d9d17183d47e1e75b2679a6bc6ab00d6166             7545 main/binary-amd64/Packages
+ 8b29033bcd188e38c420026ed82e23422cacabd8b3db7a88d57b009990bf9a56             2684 main/binary-amd64/Packages.gz
+ 0c91af73926f667dde2db6120b5d8bad7704ea0a804252cef54bd6b2b5ff648f             7546 main/binary-arm64/Packages
+ 96aebb2c078fb69b8f68fa1875dd9af5bfdd8575478fd2e7fddece66c6046a45             2690 main/binary-arm64/Packages.gz
+SHA512:
+ 4eddc6da2c8285376716cf44b7415bb6a53044514a56bf6c5324984168882e1fa9984d004520efd78fe19f0a643153bb48047d9ccf0626295b35c4b81c2c12b1              166 Release
+ 5aee74c3814454d48b215543e58743ef09b24b785247da26a1c47e75d6d51ab9437a5be3f476c52e3cdfda3fac3b519ced9511eafa169376a4d7bebcf98a57e5             7545 main/binary-amd64/Packages
+ 7487af94e930eb617802117ef4fb6a3c9a3233147036d4c2a2dde6d340a538c3daa73d34f53860eaacdd7cd98ed66bfd5bd52bdc746b8752dd1c77cb879739a3             2684 main/binary-amd64/Packages.gz
+ cbf4245ebf1d9ff0623ce01ab1d095f12a28304ff1b2fdc967b821301a0ade22fcfefbe36d54b336533276491c11c725d720f92ff64d59f11a3c608c2943026b             7546 main/binary-arm64/Packages
+ da2ae3aba86d2ded3328be58af86eb392b9742bb3c31e0b8f8f04ed4ef8e0192c20231a2688cebe6fc1712e5349fdd391393082fc2212b354550cca4ad92d875             2690 main/binary-arm64/Packages.gz

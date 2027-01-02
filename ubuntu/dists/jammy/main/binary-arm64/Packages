@@ -1,0 +1,122 @@
+Package: nginx
+Version: 100:1.31.11-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 2483
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgd3 (>= 2.1.0~alpha~), libgeoip1 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0~~alpha1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/jammy/main/binary-arm64/nginx_1.31.11-1_arm64.deb
+Size: 552986
+MD5sum: a1e3f71be3abb4b2cfcc95e0b8cae555
+SHA1: 11ef80704af0575ec6e897c27d1df2ac8340edbe
+SHA256: 86829d3e51825779c03bb9a367ac66915b86a820ed8362bba477206b493a4f87
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: nginx ("engine x") is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. Originally written by Igor Sysoev and distributed under the 2-clause BSD License.
+
+Package: openresty
+Version: 100:1.31.9.1-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 10057
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 4.2), libgd3 (>= 2.1.0~alpha~), libgeoip1 (>= 1.6.12), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0~~alpha1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Filename: dists/jammy/main/binary-arm64/openresty_1.31.9.1-1_arm64.deb
+Size: 2293518
+MD5sum: eabe2c5d3bca0f1d0a778b1427cab400
+SHA1: 38f71823f6081c3a40f4771867e89ae033dd53e4
+SHA256: 06a49cf530ac38e070530b7c7c86e0ce73b93bfdad05a7f030ac849d8e0de5cb
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenResty self-compiled package
+ OpenResty is a full-fledged web platform that integrates the standard
+ Nginx core, LuaJIT, many carefully written Lua libraries, lots of
+ high quality 3rd-party Nginx modules, and most of their external
+ dependencies. This package is a self-compiled version with additional
+ modules including ngx_upstream_jdomain and nginx-upstream-dynamic-servers.
+
+Package: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 1519
+Depends: libc6 (>= 2.34), libselinux1 (>= 3.1~), openssh-openssl-libs
+Filename: dists/jammy/main/binary-arm64/openssh_10.7.P2-1_arm64.deb
+Size: 227836
+MD5sum: 2ed1d98830d9eba87260fee7a46eef63
+SHA1: abbb11b74ae952963ca9298ca563e5e36d77bac4
+SHA256: a008f06d2d94d3334e4e3be6e9a6342bb864b4528fa70598aa9bdab0c6f15480
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh编译
+
+Package: openssh-client
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 5490
+Depends: openssh (= 100:10.7.P2-1), openssh-openssl-libs (= 100:10.7.P2-1)
+Filename: dists/jammy/main/binary-arm64/openssh-client_10.7.P2-1_arm64.deb
+Size: 791860
+MD5sum: cf8c39c88c8f4b05667dcfb7d604a6e7
+SHA1: 02dfcdfa8a5e5f745ac9da466148698b96e3c87e
+SHA256: 8d6952bfcf47cc7d9baeb0b7f1cb08f25a33214194a71dfa9cc4fed10ee6259b
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-clients编译
+
+Package: openssh-openssl-libs
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 8957
+Filename: dists/jammy/main/binary-arm64/openssh-openssl-libs_10.7.P2-1_arm64.deb
+Size: 3011038
+MD5sum: a474c740a96dd365a3337ff5f280eb7b
+SHA1: 634304e38d3d6c947805ac4908bcc77ab5507f66
+SHA256: a3641a9d4295cf6005c97075e17bc1fb9d14b0c436955903d0511677de3054b1
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: OpenSSL libraries for openssh (custom rpath build)
+
+Package: openssh-server
+Source: openssh
+Version: 100:10.7.P2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 4562
+Depends: openssh-client (= 100:10.7.P2-1)
+Filename: dists/jammy/main/binary-arm64/openssh-server_10.7.P2-1_arm64.deb
+Size: 644966
+MD5sum: ffc085a03d189af9a130ba89002151fd
+SHA1: dd3e3d4eb0ec7966c77dc330eb4bd2891d45cfa7
+SHA256: 5798d98ebaa5e5b9a0b60837c366633f0a7eb0669c58ac89d47fd45c6abde1e7
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: openssh-server编译
+
+Package: redis
+Version: 100:8.12.2-1
+Architecture: arm64
+Maintainer: codetiger <admin@111179.xyz>
+Installed-Size: 6699
+Depends: libc6 (>= 2.34), libssl3 (>= 3.0.0~~alpha1), libsystemd0
+Filename: dists/jammy/main/binary-arm64/redis_8.12.2-1_arm64.deb
+Size: 2116282
+MD5sum: fa8c93de3655417256ec1a66dac53104
+SHA1: 8807ff1c5d6564dc0869ce31b13d3054fcd652a9
+SHA256: ee03d304a2929a019d4d54a7638d526cba10c4d74ff08d3d1fcc3dca65a65686
+Section: web
+Priority: optional
+Homepage: https://111179.xyz
+Description: Redis self-compiled package
+ Redis is an open-source, in-memory data structure store, used as a
+ database, cache, and message broker. This package is a self-compiled
+ version from source.
+
